@@ -4,8 +4,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Essential Content Types\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/tags/_s\n"
-"POT-Creation-Date: 2026-06-16 14:17+0545\n"
-"PO-Revision-Date: 2026-06-16 14:17+0545\n"
+"POT-Creation-Date: 2026-11-16 14:32+0545\n"
+"PO-Revision-Date: 2026-11-16 14:32+0545\n"
 "Last-Translator: Charles Girardin <girardin.charles.57@gmail.com>\n"
 "Language-Team: Catch Plugins <info@catchplugins.com>\n"
 "Language: fr_FR\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 "X-Poedit-KeywordsList: "
 "__;_e;_n:1,2;_x:1,2c;esc_attr_e;esc_attr__;_nx;_x;esc_html_e;esc_html__;_ex:1,2c;_nx:4c,1,2;_nx_noop:4c,1,2;_n_noop:1,2;__ngettext_noop:1,2;_c,_nc:4c,1,2\n"
 "X-Poedit-Basepath: .\n"
@@ -69,7 +69,7 @@ msgstr "Erreur de connexion. Veuillez réessayer."
 msgid "Support Forum"
 msgstr "Support"
 
-#: ../admin/class-essential-content-types-admin.php:254
+#: ../admin/class-essential-content-types-admin.php:263
 msgid "Rate"
 msgstr ""
 
@@ -87,7 +87,7 @@ msgstr "Contenus en vedette"
 #: ../admin/partials/dashboard-display.php:113
 #: ../admin/partials/essential-content-types-admin-display.php:118
 #: ../admin/partials/essential-content-types-admin-display.php:335
-#: ../essential-content-types.php:246
+#: ../essential-content-types.php:248
 msgid "Featured Content"
 msgstr "Contenu en vedette"
 
@@ -353,17 +353,17 @@ msgid "Featured Content Archive Featured Image"
 msgstr "Image en vedette du contenu vedette de l'archive"
 
 #: ../admin/class-featured-content.php:664 ../admin/class-portfolio.php:791
-#: ../admin/class-service.php:628
+#: ../admin/class-service.php:627
 msgid "Types"
 msgstr "Types"
 
 #: ../admin/class-featured-content.php:696 ../admin/class-portfolio.php:823
-#: ../admin/class-service.php:660
+#: ../admin/class-service.php:659
 msgid "Tags"
 msgstr "Tags"
 
 #: ../admin/class-featured-content.php:724 ../admin/class-portfolio.php:853
-#: ../admin/class-service.php:690
+#: ../admin/class-service.php:689
 #, php-format
 msgid "<span>Author:</span> <a href=\"%1$s\">%2$s</a>"
 msgstr "<span>Auteur:</span> <a href=\"%1$s\">%2$s</a>"
@@ -611,7 +611,7 @@ msgstr[0] "%1$d Aliment au menu"
 msgstr[1] "%1$d Aliments au menu"
 
 #: ../admin/class-food-menu.php:474 ../admin/class-food-menu.php:475
-#: ../admin/class-food-menu.php:996
+#: ../admin/class-food-menu.php:1000
 msgid "Add Many Items"
 msgstr "Ajouter de nombreux éléments"
 
@@ -627,8 +627,8 @@ msgstr "Miniature"
 msgid "Labels"
 msgstr "Étiquettes"
 
-#: ../admin/class-food-menu.php:562 ../admin/class-food-menu.php:1015
-#: ../admin/class-food-menu.php:1061 ../admin/class-food-menu.php:1069
+#: ../admin/class-food-menu.php:562 ../admin/class-food-menu.php:1019
+#: ../admin/class-food-menu.php:1065 ../admin/class-food-menu.php:1073
 msgid "Price"
 msgstr "Prix"
 
@@ -638,35 +638,35 @@ msgstr "Prix"
 msgid "Order"
 msgstr "Commander"
 
-#: ../admin/class-food-menu.php:632 ../admin/class-food-menu.php:690
+#: ../admin/class-food-menu.php:632 ../admin/class-food-menu.php:694
 msgid "Save New Order"
 msgstr "Sauvegarder une nouvelle commande"
 
-#: ../admin/class-food-menu.php:895
+#: ../admin/class-food-menu.php:899
 msgid "edit"
 msgstr "modifier"
 
-#: ../admin/class-food-menu.php:897
+#: ../admin/class-food-menu.php:901
 msgid "Uncategorized"
 msgstr "Non classé"
 
-#: ../admin/class-food-menu.php:903
+#: ../admin/class-food-menu.php:907
 msgid "Move menu section up"
 msgstr "Déplacer la section du menu vers le haut"
 
-#: ../admin/class-food-menu.php:903
+#: ../admin/class-food-menu.php:907
 msgid "UP"
 msgstr "Haut"
 
-#: ../admin/class-food-menu.php:905
+#: ../admin/class-food-menu.php:909
 msgid "Move menu section down"
 msgstr "Déplacer la section du menu vers le bas"
 
-#: ../admin/class-food-menu.php:905
+#: ../admin/class-food-menu.php:909
 msgid "DOWN"
 msgstr "Bas"
 
-#: ../admin/class-food-menu.php:998
+#: ../admin/class-food-menu.php:1002
 msgid ""
 "Use the <kbd>TAB</kbd> key on your keyboard to move between colums and the "
 "<kbd>ENTER</kbd> or <kbd>RETURN</kbd> key to save each row and move on to "
@@ -676,15 +676,15 @@ msgstr ""
 "les colonnes et la touche <kbd>ENTRÉE</kbd> ou <kbd>RETOUR</kbd> pour "
 "enregistrer chaque ligne et passer à la suivante."
 
-#: ../admin/class-food-menu.php:1002
+#: ../admin/class-food-menu.php:1006
 msgid "Add to section:"
 msgstr "Ajouter à la section :"
 
-#: ../admin/class-food-menu.php:1014
+#: ../admin/class-food-menu.php:1018
 msgid "Name"
 msgstr "Nom"
 
-#: ../admin/class-food-menu.php:1016
+#: ../admin/class-food-menu.php:1020
 msgid ""
 "Labels: <small>spicy, favorite, etc. <em>Separate Labels with commas</em></"
 "small>"
@@ -692,28 +692,28 @@ msgstr ""
 "Étiquettes : <small>épicé, préféré, etc. <em>Étiquettes séparées par des "
 "virgules</em></small>"
 
-#: ../admin/class-food-menu.php:1017
+#: ../admin/class-food-menu.php:1021
 msgid "Description"
 msgstr "Description"
 
-#: ../admin/class-food-menu.php:1038
+#: ../admin/class-food-menu.php:1042
 msgid "New Row"
 msgstr "Nouvelle rangée"
 
-#: ../admin/class-food-menu.php:1047
+#: ../admin/class-food-menu.php:1051
 msgid "Add These New Menu Items"
 msgstr "Ajouter ces nouveaux éléments de menu"
 
-#: ../admin/class-food-menu.php:1145 ../admin/class-food-menu.php:1165
+#: ../admin/class-food-menu.php:1153 ../admin/class-food-menu.php:1173
 msgctxt "Nova label separator"
 msgid ", "
 msgstr ", "
 
-#: ../admin/class-food-menu.php:1167
+#: ../admin/class-food-menu.php:1175
 msgid "No Labels"
 msgstr "Libellés"
 
-#: ../admin/class-food-menu.php:1548
+#: ../admin/class-food-menu.php:1556
 msgid ""
 "Your Food Menu Archive currently has no entries. You can start creating them "
 "on your dashboard."
@@ -758,7 +758,7 @@ msgstr "Projet"
 #: ../admin/class-portfolio.php:261 ../admin/class-portfolio.php:491
 #: ../admin/partials/essential-content-types-admin-display.php:108
 #: ../admin/partials/essential-content-types-admin-display.php:323
-#: ../essential-content-types.php:245
+#: ../essential-content-types.php:247
 msgid "Portfolio"
 msgstr "Portfolio"
 
@@ -980,7 +980,7 @@ msgstr "Eléments de service"
 #: ../admin/class-service.php:337 ../admin/partials/dashboard-display.php:154
 #: ../admin/partials/essential-content-types-admin-display.php:123
 #: ../admin/partials/essential-content-types-admin-display.php:347
-#: ../essential-content-types.php:243
+#: ../essential-content-types.php:245
 msgid "Services"
 msgstr "Services"
 
@@ -1189,7 +1189,7 @@ msgstr "Contenu des archives du service"
 msgid "Service Archive Featured Image"
 msgstr "Image à la une de l’archive de service"
 
-#: ../admin/class-service.php:743
+#: ../admin/class-service.php:742
 msgid ""
 "Your Service Archive currently has no entries. You can start creating them "
 "on your dashboard."
@@ -1224,7 +1224,7 @@ msgstr "Témoignages clients"
 
 #: ../admin/class-testimonial.php:292
 #: ../admin/partials/essential-content-types-admin-display.php:359
-#: ../essential-content-types.php:244
+#: ../essential-content-types.php:246
 msgid "Testimonial"
 msgstr "Témoignage"
 
@@ -2028,7 +2028,7 @@ msgstr ""
 msgid "check our free plugins."
 msgstr "consultez nos plugins gratuits."
 
-#: ../essential-content-types.php:66
+#: ../essential-content-types.php:68
 #, php-format
 msgid ""
 "Sorry, Pro plugin is already active. No need to activate Free version. "
@@ -2041,12 +2041,12 @@ msgstr ""
 msgid "Themes by CatchThemes"
 msgstr "Thèmes par CatchThemes"
 
-#: ../includes/CatchThemesThemePlugin.php:444
+#: ../includes/CatchThemesThemePlugin.php:448
 msgctxt "Plugin Installer"
 msgid "Catch Plugins"
 msgstr "Catch Plugins"
 
-#: ../includes/CatchThemesThemePlugin.php:488
+#: ../includes/CatchThemesThemePlugin.php:492
 #, fuzzy, php-format
 #| msgid ""
 #| "You can use any of our free plugins or premium plugins from <a "

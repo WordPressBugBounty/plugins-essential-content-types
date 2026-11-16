@@ -554,7 +554,6 @@ class Essential_Content_Service
     {
 
         $query = self::service_query($atts);
-        $atts['service_index_number'] = 0;
 
         ob_start();
 

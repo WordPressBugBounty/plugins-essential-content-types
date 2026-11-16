@@ -34,6 +34,9 @@ $essential_content_types_options = array(
     'ect_portfolio',
     'ect_testimonial',
     'ect_featured_content',
+    'ect_service',
+    'ect_food_menu',
+    'ctp_options',
 );
 
 if ( ! is_multisite() ) {
@@ -42,13 +45,15 @@ if ( ! is_multisite() ) {
         delete_option( $essential_content_types_option );
     }
 } else {
-    // For Multisite
+    // For Multisite: these options are stored per-blog via update_option(),
+    // so they must be removed with delete_option() inside each blog context,
+    // not delete_site_option() (which targets network-wide options).
     $essential_content_types_sites = get_sites( array( 'fields' => 'ids', 'number' => 0 ) );
 
     foreach ( $essential_content_types_sites as $essential_content_types_blog_id ) {
         switch_to_blog( $essential_content_types_blog_id );
         foreach ( $essential_content_types_options as $essential_content_types_option ) {
-            delete_site_option( $essential_content_types_option );
+            delete_option( $essential_content_types_option );
         }
         restore_current_blog();
     }

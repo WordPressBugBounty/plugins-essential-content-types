@@ -251,6 +251,15 @@ class Essential_Content_Types_Admin
 		if (ESSENTIAL_CONTENT_TYPES_BASENAME == $file) {
 
 			$meta_fields[] = '<a href="https://catchplugins.com/support-forum/forum/essential-content-type/" target="_blank">' . esc_html__( 'Support Forum', 'essential-content-types' ) . '</a>';
+			$stars_color = '#ffb900';
+
+			$rate_stars_style = '<style>'
+				. '.ct-rate-stars{display:inline-block;color:' . esc_attr($stars_color) . ';position:relative;top:3px;}'
+				. '.ct-rate-stars svg{fill:' . esc_attr($stars_color) . ';}'
+				. '.ct-rate-stars svg:hover{fill:' . esc_attr($stars_color) . '}'
+				. '.ct-rate-stars svg:hover ~ svg{fill:none;}'
+				. '</style>';
+
 			$meta_fields[] = "<a href='https://wordpress.org/support/plugin/essential-content-types/#reviews' target='_blank' title='" . esc_attr__( 'Rate', 'essential-content-types' ) . "'>
 			        <i class='ct-rate-stars'>"
 				. "<svg xmlns='http://www.w3.org/2000/svg' width='15' height='15' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='feather feather-star'><polygon points='12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2'/></svg>"
@@ -258,16 +267,7 @@ class Essential_Content_Types_Admin
 				. "<svg xmlns='http://www.w3.org/2000/svg' width='15' height='15' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='feather feather-star'><polygon points='12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2'/></svg>"
 				. "<svg xmlns='http://www.w3.org/2000/svg' width='15' height='15' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='feather feather-star'><polygon points='12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2'/></svg>"
 				. "<svg xmlns='http://www.w3.org/2000/svg' width='15' height='15' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='feather feather-star'><polygon points='12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2'/></svg>"
-				. '</i></a>';
-
-			$stars_color = '#ffb900';
-
-			echo '<style>'
-				. '.ct-rate-stars{display:inline-block;color:' . esc_attr($stars_color) . ';position:relative;top:3px;}'
-				. '.ct-rate-stars svg{fill:' . esc_attr($stars_color) . ';}'
-				. '.ct-rate-stars svg:hover{fill:' . esc_attr($stars_color) . '}'
-				. '.ct-rate-stars svg:hover ~ svg{fill:none;}'
-				. '</style>';
+				. '</i></a>' . $rate_stars_style;
 		}
 
 		return $meta_fields;

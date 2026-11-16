@@ -147,7 +147,7 @@ class CatchThemesThemePlugin
 	{
 
 		if ('theme-install.php' === $hook_suffix) {
-			wp_enqueue_script('our-themes-script', plugin_dir_url(__FILE__) . '../js/our-themes.js', array('jquery'), '2018-05-16', true);
+			wp_enqueue_script('our-themes-script', plugin_dir_url(__FILE__) . '../js/our-themes.js', array('jquery'), ESSENTIAL_CONTENT_TYPES_VERSION, true);
 		}
 	}
 
@@ -187,7 +187,11 @@ class CatchThemesThemePlugin
 		if (empty($_POST['theme_action'])) {
 			wp_send_json_error('missing_theme_action');
 		}
-		$theme_action = sanitize_key($_POST['theme_action']);
+		$theme_action = sanitize_key(wp_unslash($_POST['theme_action']));
+
+		// Sanitize once here so each branch can compare against it safely.
+		$customized_theme = isset($_POST['customized_theme']) ? sanitize_text_field(wp_unslash($_POST['customized_theme'])) : '';
+
 		$themes       = array();
 		$args         = array();
 
@@ -207,7 +211,7 @@ class CatchThemesThemePlugin
 		if (! array_key_exists('page', $_POST)) {
 			$args['page'] = 1;
 		} else {
-			$args['page'] = absint($_POST['page']);
+			$args['page'] = absint(wp_unslash($_POST['page']));
 		}
 
 		require_once ABSPATH . 'wp-admin/includes/theme.php';
@@ -218,7 +222,7 @@ class CatchThemesThemePlugin
 			$themes = array('themes' => wp_prepare_themes_for_js());
 			foreach ($themes['themes'] as &$theme) {
 				$theme['type']   = 'installed';
-				$theme['active'] = (isset($_POST['customized_theme']) && $_POST['customized_theme'] === $theme['id']);
+				$theme['active'] = ('' !== $customized_theme && $customized_theme === $theme['id']);
 			}
 		} elseif ('catchthemes' === $theme_action) {
 
@@ -299,7 +303,7 @@ class CatchThemesThemePlugin
 				}
 
 				// Set active based on customized theme.
-				$theme->active = (isset($_POST['customized_theme']) && $_POST['customized_theme'] === $theme->slug);
+				$theme->active = ('' !== $customized_theme && $customized_theme === $theme->slug);
 
 				// Map available theme properties to installed theme properties.
 				$theme->id            = $theme->slug;
@@ -394,7 +398,7 @@ class CatchThemesThemePlugin
 				}
 
 				// Set active based on customized theme.
-				$theme->active = (isset($_POST['customized_theme']) && $_POST['customized_theme'] === $theme->slug);
+				$theme->active = ('' !== $customized_theme && $customized_theme === $theme->slug);
 
 				// Map available theme properties to installed theme properties.
 				$theme->id            = $theme->slug;

@@ -24,32 +24,17 @@ if (! defined('ABSPATH')) {
         <?php if (false != $atts['display_types'] || false != $atts['display_tags'] || false != $atts['display_author']) : ?>
             <div class="featured-content-entry-meta entry-meta">
                 <?php
-                // if (false != $atts['display_types']) {
-                //     echo Essential_Content_Featured_Content::get_content_type(get_the_ID());
-                // }
-
                 if (false != $atts['display_types'] && Essential_Content_Featured_Content::get_content_type(get_the_ID())) {
                     echo wp_kses_post(Essential_Content_Featured_Content::get_content_type(get_the_ID()));
                 }
-
-
-                // if (false != $atts['display_tags']) {
-                //     echo Essential_Content_Featured_Content::get_content_tags(get_the_ID());
-                // }
 
                 if (false != $atts['display_tags'] && Essential_Content_Featured_Content::get_content_tags(get_the_ID())) {
                     echo wp_kses_post(Essential_Content_Featured_Content::get_content_tags(get_the_ID()));
                 }
 
-
-                // if (false != $atts['display_author']) {
-                //     echo Essential_Content_Featured_Content::get_content_author(get_the_ID());
-                // }
-
                 if (false != $atts['display_author'] && Essential_Content_Featured_Content::get_content_author(get_the_ID())) {
                     echo wp_kses_post(Essential_Content_Featured_Content::get_content_author(get_the_ID()));
                 }
-
                 ?>
             </div>
         <?php endif; ?>

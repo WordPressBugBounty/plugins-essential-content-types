@@ -55,4 +55,3 @@ if (! defined('ABSPATH')) {
 	}
 	?>
 </div><!-- close .service-entry -->
-<?php $atts['service_index_number']++;

@@ -16,11 +16,13 @@
  * Plugin Name:       Essential Content Types
  * Plugin URI:        https://catchplugins.com/plugins/essential-content-types/
  * Description:       Essential Content Types allows you to feature the impressive content through different content/post types on your website just the way you want it. These content/post types are missed by the themes in WordPress Theme Directory as the feature falls more towards the plugins’ territory.
- * Version:           2.6
+ * Version:           2.7
  * Author:            Catch Plugins
  * Author URI:        https://catchplugins.com
  * License:           GPL-3.0+
  * License URI:       https://www.gnu.org/licenses/gpl-3.0.txt
+ * Requires at least: 5.9
+ * Requires PHP:      7.4
  * Text Domain:       essential-content-types
  * Domain Path:       /languages
  */
@@ -32,7 +34,7 @@ if (! defined('WPINC')) {
 
 // Define Version
 if (! defined('ESSENTIAL_CONTENT_TYPES_VERSION')) {
-	define('ESSENTIAL_CONTENT_TYPES_VERSION', '2.6');
+	define('ESSENTIAL_CONTENT_TYPES_VERSION', '2.7');
 }
 
 /**
@@ -199,7 +201,7 @@ add_filter('body_class', 'ect_body_classes');
 require plugin_dir_path(__FILE__) . '/includes/ctp-tabs-removal.php';
 
 $essential_content_types_ctp_options = ctp_get_options();
-if ( 1 == $essential_content_types_ctp_options['theme_plugin_tabs'] ) {
+if ( is_admin() && 1 == $essential_content_types_ctp_options['theme_plugin_tabs'] ) {
 	/* Adds Catch Themes tab in Add theme page and Themes by Catch Themes in Customizer's change theme option. */
 	if (! class_exists('CatchThemesThemePlugin') && ! function_exists('add_our_plugins_tab')) {
 		require plugin_dir_path(__FILE__) . '/includes/CatchThemesThemePlugin.php';

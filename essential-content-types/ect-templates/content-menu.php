@@ -20,7 +20,7 @@ if (! defined('ABSPATH')) {
 		<div class="entry-container">
 			<div class="entry-description">
 				<header class="entry-header">
-					<?php the_title('<h2 class="entry-title"><a href="' . get_the_permalink() . '">', '</a></h2>'); ?>
+					<?php the_title('<h2 class="entry-title"><a href="' . esc_url(get_the_permalink()) . '">', '</a></h2>'); ?>
 				</header>
 
 				<div class="entry-content">
@@ -28,9 +28,11 @@ if (! defined('ABSPATH')) {
 				</div>
 			</div>
 
-			<div class="entry-price">
-				<p class="item-price"><?php echo esc_html(get_post_meta(get_the_ID(), 'ect_food_price', true)); ?></p>
-			</div>
+			<?php if (! post_password_required()) : ?>
+				<div class="entry-price">
+					<p class="item-price"><?php echo esc_html(get_post_meta(get_the_ID(), 'ect_food_price', true)); ?></p>
+				</div>
+			<?php endif; ?>
 		</div>
 	</div><!-- .hentry-inner -->
 </article><!-- .hentry -->

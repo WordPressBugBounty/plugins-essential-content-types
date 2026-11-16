@@ -4,8 +4,8 @@ Donate link: https://catchplugins.com/plugins/essential-content-types-pro/
 Tags: custom post types, custom content types, post types, taxonomy, content types
 Requires at least: 5.9
 Requires PHP: 7.4
-Tested up to: 7.0
-Stable tag: 2.6
+Tested up to: 7.1
+Stable tag: 2.7
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -168,7 +168,7 @@ The example will display up to ten menu items. It will only display menu items i
 
 To translate the plugin, use translate.wordpress.org (GlotPress). You only need your WordPress.org account to join the collaborative translation project.
 
-You can translate Essential Widgets on [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/essential-content-types/).
+You can translate Essential Content Types on [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/essential-content-types/).
 
 == Installation ==
 
@@ -201,6 +201,15 @@ Not so easy way (via FTP) :
 5. Customizer: Services Archive Options
 
 == Changelog ==
+
+= 2.7 (Released: November 16, 2026) =
+* Security Fix: Food Menu prices and Testimonial positions are no longer shown for password-protected items until the correct password is entered (reported by Respect)
+* Bug Fixed: Uninstalling the plugin now removes all of its settings on every site of a multisite network, including the Service, Food Menu, and tab options that were left behind before
+* Improved: Hardened the theme/plugin browser screen by fully sanitizing form input
+* Improved: Food Menu price and drag-and-drop reordering now check user permissions before saving
+* Improved: Added the minimum WordPress and PHP versions to the plugin details
+* Improved: Minor code cleanup and removal of unused code
+* Compatibility check up to WordPress 7.1
 
 = 2.6 (Released: June 16, 2026) =
 * Bug Fixed: Settings page no longer shows PHP warnings when a content type's options haven't been saved yet

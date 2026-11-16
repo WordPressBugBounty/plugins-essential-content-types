@@ -35,8 +35,6 @@ class Essential_Content_Types_Activator {
 	 * @since    1.0.0
 	 */
 	public static function activate() {
-				array( 'Jetpack_Portfolio', 'activation_post_type_support' );
-
 				$options = array(
 					'ect_portfolio',
 					'ect_testimonial',

@@ -636,8 +636,12 @@ class Essential_Content_Food_Menu
 		if ( ! ( isset( $_REQUEST['drag-drop-reorder'] ) && wp_verify_nonce( sanitize_key( wp_unslash( $_REQUEST['drag-drop-reorder'] ) ), 'drag-drop-reorder' ) ) )
 			return;
 
-		$term_pairs  = isset( $_REQUEST['ect_food_menu_term'] ) ? array_map( 'absint', $_REQUEST['ect_food_menu_term'] ) : array();
-		$order_pairs = isset( $_REQUEST['ect_food_order'] ) ? array_map( 'absint', $_REQUEST['ect_food_order'] ) : array();
+		// make sure the current user is allowed to edit these menu items
+		if ( ! current_user_can( 'edit_posts' ) )
+			return;
+
+		$term_pairs  = isset( $_REQUEST['ect_food_menu_term'] ) ? array_map( 'absint', (array) wp_unslash( $_REQUEST['ect_food_menu_term'] ) ) : array();
+		$order_pairs = isset( $_REQUEST['ect_food_order'] ) ? array_map( 'absint', (array) wp_unslash( $_REQUEST['ect_food_order'] ) ) : array();
 
 		foreach ($order_pairs as $ID => $menu_order) {
 			$ID = absint($ID);
@@ -1074,6 +1078,10 @@ class Essential_Content_Food_Menu
 	function add_post_meta($post_id)
 	{
 		if ( ! isset( $_POST['ect_food_menu_nonce'] ) || ! wp_verify_nonce( sanitize_key( wp_unslash( $_POST['ect_food_menu_nonce'] ) ), 'ect_food_menu_price' ) ) {
+			return;
+		}
+
+		if ( ! current_user_can( 'edit_post', $post_id ) ) {
 			return;
 		}
 
