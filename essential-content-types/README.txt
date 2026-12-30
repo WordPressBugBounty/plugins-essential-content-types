@@ -4,8 +4,8 @@ Donate link: https://catchplugins.com/plugins/essential-content-types-pro/
 Tags: custom post types, custom content types, post types, taxonomy, content types
 Requires at least: 5.9
 Requires PHP: 7.4
-Tested up to: 7.1
-Stable tag: 2.7
+Tested up to: 7.2
+Stable tag: 2.7.1
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -201,6 +201,10 @@ Not so easy way (via FTP) :
 5. Customizer: Services Archive Options
 
 == Changelog ==
+
+= 2.7.1 (Released: December 30, 2026) =
+* Compatibility check up to WordPress 7.2.
+* Updated deprecated jQuery code for jQuery 4 compatibility.
 
 = 2.7 (Released: November 16, 2026) =
 * Security Fix: Food Menu prices and Testimonial positions are no longer shown for password-protected items until the correct password is entered (reported by Respect)
